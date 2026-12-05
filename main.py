@@ -4,8 +4,8 @@
 from pathlib import Path
 
 ENTRY = (
-    "Next week your wallet charts a bullish cusp — "
-    "until you refresh and the stars are red candles."
+    "Next week your wallet's stars align — "
+    "then you refresh and they're red candles."
 )
 
 def main() -> None:
